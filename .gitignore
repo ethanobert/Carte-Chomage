@@ -1,0 +1,25 @@
+# Environnements virtuels et fichiers générés par Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Fichiers temporaires et réglages locaux
+*.tmp
+*.bak
+*.log
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.env
+.claude/settings.local.json
+
+# Fichiers bruts volumineux : inutiles à la page, qui contient déjà ses données.
+# Adresses de téléchargement : voir « Sources et licences » dans README.md.
+data/raw/*.xls
+data/raw/*.xlsx
+data/raw/*.zip
+data/raw/*.geojson
